@@ -27,13 +27,17 @@ def read_entries():
         entries.append({
             "year": m[1], "week": int(m[2]), "file": f.name,
             "title": meta.get("title", "").strip(),
-            "date": f"{d.day} {d:%b %Y}",
+            "date": f"{d:%d %b %Y}".upper(),
         })
     return sorted(entries, key=lambda e: (e["year"], e["week"]), reverse=True)
 
 
+def profile_line(e):
+    return f'<a href="devlogs/{e["file"]}">{e["title"]}</a> &nbsp;<sub>· W{e["week"]} · {e["date"]}</sub><br>'
+
+
 def line(e, prefix):
-    return f"- **[Week {e['week']} · {e['year']} — {e['title']}]({prefix}{e['file']})** · {e['date']}"
+    return f"- [{e['title']}]({prefix}{e['file']}) &nbsp;<sub>W{e['week']} · {e['date']}</sub>"
 
 
 def replace_block(path, body):
@@ -46,7 +50,7 @@ def replace_block(path, body):
 
 def main():
     entries = read_entries()
-    replace_block(ROOT / "README.md", "\n".join(line(e, "devlogs/") for e in entries[:LATEST]))
+    replace_block(ROOT / "README.md", "\n".join(profile_line(e) for e in entries[:LATEST]))
     index = DEVLOGS / "README.md"
     if not index.exists():
         index.write_text("# Devlog\n\nEvery week: changes, updates and new games.\n\n"

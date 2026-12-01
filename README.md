@@ -1,47 +1,46 @@
 <p align="center">
-  <img src="assets/banner.png" alt="NSS — Neon Scrap Studio" width="100%">
+  <img src="assets/banner.png" alt="Neon Scrap Studio" width="100%">
 </p>
+
+<p align="center"><sub>I N D E P E N D E N T &nbsp;&nbsp; G A M E &nbsp;&nbsp; S T U D I O</sub></p>
 
 <h3 align="center">Neon Scrap Studio</h3>
 
 <p align="center">
-  <b>Small indie studio. Games built from scraps, lit in neon.</b><br>
-  <sub>New devlog every week: what changed, what broke, what's next.</sub>
+  Small, focused games with a neon heart.<br>
+  A new devlog every week — what changed, what's new, what's next.
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
+
+<br>
+
+<p align="center"><sub>C U R R E N T &nbsp;&nbsp; W O R K</sub></p>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="260"><b>LIGHTCUT</b><br><sub>Arcade · Web</sub><br><sub><i>Playable prototype</i></sub></td>
+    <td align="center" width="260"><b>Untitled story game</b><br><sub>Story RPG · PC</sub><br><sub><i>Concept &amp; art</i></sub></td>
+  </tr>
+</table>
+</div>
+
+<br>
+
+<p align="center"><sub>D E V L O G</sub></p>
 
 <p align="center">
-  <a href="devlogs/"><img src="https://img.shields.io/badge/devlog-weekly-22d3ee?style=flat-square&labelColor=000000" alt="Weekly devlog"></a>
-  <img src="https://img.shields.io/badge/status-building-ff9f1c?style=flat-square&labelColor=000000" alt="Status: building">
-  <img src="https://img.shields.io/badge/platforms-PC%20%C2%B7%20Web%20%C2%B7%20Mobile-22d3ee?style=flat-square&labelColor=000000" alt="Platforms">
-</p>
-
-<br>
-
-### ◆ In the workshop
-
-| Game | Type | Status |
-| :-- | :-- | :-- |
-| **LIGHTCUT** | Neon arcade · Web | 🟠 Playable prototype |
-| **Untitled story game** | 2D story RPG · PC | ⚪ Concept & art |
-
-<br>
-
-### ◆ Devlog
-
 <!-- DEVLOG:START -->
-- **[Week 49 · 2026 — Studio online](devlogs/2026-W49.md)** · 1 Dec 2026
+<a href="devlogs/2026-W49.md">Studio online</a> &nbsp;<sub>· W49 · 01 DEC 2026</sub><br>
 <!-- DEVLOG:END -->
-
-<sub>→ <a href="devlogs/">All devlogs</a></sub>
-
-<br>
-
-### ◆ Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,cs,blender,js,html,css,php,mysql&theme=dark" alt="Unity, C#, Blender, JavaScript, HTML, CSS, PHP, MySQL">
+<br><sub><a href="devlogs/">Read all entries →</a></sub>
 </p>
 
 <br>
 
-<p align="center"><sub>◇ built from scraps · lit in neon ◇</sub></p>
+<p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
+
+<p align="center"><sub>Unity &nbsp;·&nbsp; C# &nbsp;·&nbsp; Blender &nbsp;·&nbsp; JavaScript</sub></p>
+
+<p align="center"><sub>© 2026 Neon Scrap Studio</sub></p>

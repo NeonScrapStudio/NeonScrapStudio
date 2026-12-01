@@ -3,24 +3,29 @@ title: Short headline for the week
 date: YYYY-MM-DD
 ---
 
-# Week NN · YYYY — Short headline for the week
-
 <!-- Copy this file, rename it to YYYY-Www.md (e.g. 2026-W50.md), fill it in, commit.
-     The profile README updates itself within a minute. -->
+     The profile updates itself within a minute. Delete sections you don't need. -->
 
-## ✦ New
-- New game / feature / content.
+<sub>DEVLOG · WEEK NN · DD MON YYYY</sub>
 
-## ✦ Updates
-- **Game name:** what changed.
+## Short headline for the week
 
-## ✦ Fixes
+One or two sentences on the week.
+
+#### New
+- New game, feature or content.
+
+#### Updates
+- **Game name** — what changed.
+
+#### Fixes
 - Bug that got squashed.
 
-## ✦ Next week
+#### Next
 - What's planned.
 
-<!-- Optional screenshot: put the image in assets/devlog/ and use
-     ![caption](../assets/devlog/2026-W50.png) -->
+<!-- Optional screenshot: put it in assets/devlog/ and use
+     <img src="../assets/devlog/2026-W50.png" width="100%" alt="caption"> -->
 
-<sub>← [All devlogs](README.md)</sub>
+---
+<sub><a href="README.md">← All entries</a></sub>

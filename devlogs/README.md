@@ -1,9 +1,14 @@
-# Devlog
+<p align="center"><sub>N E O N &nbsp;&nbsp; S C R A P &nbsp;&nbsp; S T U D I O</sub></p>
 
-Every week: changes, updates and new games.
+<h3 align="center">Devlog</h3>
+
+<p align="center">Every week — what changed, what's new, what's next.</p>
+
+<p align="center"><img src="../assets/divider.svg" width="200" alt=""></p>
 
 <!-- DEVLOG:START -->
-- **[Week 49 · 2026 — Studio online](2026-W49.md)** · 1 Dec 2026
+- [Studio online](2026-W49.md) &nbsp;<sub>W49 · 01 DEC 2026</sub>
 <!-- DEVLOG:END -->
 
-<sub>← [Back to profile](../README.md)</sub>
+<br>
+<p align="center"><sub><a href="../README.md">← Back to profile</a></sub></p>
