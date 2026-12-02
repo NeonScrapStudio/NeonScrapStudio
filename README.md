@@ -11,6 +11,10 @@
   A new devlog every week — what changed, what's new, what's next.
 </p>
 
+<p align="center">
+  <a href="https://neonscrapstudio.com"><b>neonscrapstudio.com</b></a> &nbsp;·&nbsp; <a href="mailto:contact@neonscrapstudio.com">contact@neonscrapstudio.com</a>
+</p>
+
 <p align="center"><img src="assets/divider.svg" width="200" alt=""></p>
 
 <br>
@@ -20,7 +24,7 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="260"><b>LIGHTCUT</b><br><sub>Arcade · Web</sub><br><sub><i>Playable prototype</i></sub></td>
+    <td align="center" width="260"><b><a href="https://neonscrapstudio.com">LIGHTCUT</a></b><br><sub>Arcade · Android</sub><br><sub><i>In development · coming to Google Play</i></sub></td>
     <td align="center" width="260"><b>Untitled story game</b><br><sub>Story RPG · PC</sub><br><sub><i>Concept &amp; art</i></sub></td>
   </tr>
 </table>
