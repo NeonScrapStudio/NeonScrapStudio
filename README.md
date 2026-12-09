@@ -36,6 +36,7 @@
 
 <p align="center">
 <!-- DEVLOG:START -->
+<a href="devlogs/2026-W50.md">The road goes to 1000</a> &nbsp;<sub>· W50 · 07 DEC 2026</sub><br>
 <a href="devlogs/2026-W49.md">Studio online</a> &nbsp;<sub>· W49 · 01 DEC 2026</sub><br>
 <!-- DEVLOG:END -->
 <br><sub><a href="devlogs/">Read all entries →</a></sub>
