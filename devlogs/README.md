@@ -7,6 +7,7 @@
 <p align="center"><img src="../assets/divider.svg" width="200" alt=""></p>
 
 <!-- DEVLOG:START -->
+- [The road goes to 1000](2026-W50.md) &nbsp;<sub>W50 · 07 DEC 2026</sub>
 - [Studio online](2026-W49.md) &nbsp;<sub>W49 · 01 DEC 2026</sub>
 <!-- DEVLOG:END -->
 
